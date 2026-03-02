@@ -1,0 +1,39 @@
+{
+  "name": "clawpass-sdk",
+  "version": "1.0.0",
+  "description": "Logic-Driven Authentication Layer for Autonomous Agents.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "base",
+    "ai",
+    "autonomous-agents",
+    "authentication",
+    "web3",
+    "middleware",
+    "clawpass"
+  ],
+  "author": "ClawPass",
+  "homepage": "https://www.clawpass.tech",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/clawpass/clawpass-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/clawpass/clawpass-sdk/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.3.3",
+    "typescript": "^5.9.3"
+  }
+}
